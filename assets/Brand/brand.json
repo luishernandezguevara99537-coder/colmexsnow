@@ -1,0 +1,142 @@
+{
+  "id": "019d924f-14dc-700b-af4c-a8a9101edcd8",
+  "startedAt": "2026-04-15T18:02:28.206Z",
+  "endedAt": "2026-04-15T18:02:30.427Z",
+  "endpoint": "search",
+  "formState": {
+    "extractSetupCompleted": false,
+    "urls": [],
+    "extractSchema": {
+      "type": "object",
+      "required": [],
+      "properties": {
+        "company_mission": {
+          "type": "string"
+        },
+        "supports_sso": {
+          "type": "boolean"
+        },
+        "is_open_source": {
+          "type": "boolean"
+        },
+        "is_in_yc": {
+          "type": "boolean"
+        }
+      }
+    },
+    "extractPrompt": "Extract the company details, following the schema.",
+    "enableWebSearch": false,
+    "constrainUrls": false,
+    "options": {
+      "onlyMainContent": false,
+      "parsePDF": true,
+      "stealthMode": false,
+      "excludeTags": [],
+      "includeTags": [],
+      "waitFor": "",
+      "timeout": "",
+      "maxAge": "2 days",
+      "ignoreSitemap": false,
+      "crawlEntireDomain": false,
+      "sitemap": "include",
+      "limit": "10",
+      "maxDepth": "",
+      "excludePaths": [],
+      "includePaths": [],
+      "includeSubdomains": false,
+      "search": "",
+      "scrapeContentFromSearchResults": true,
+      "timeBasedSearch": "",
+      "location": "",
+      "prompt": ""
+    },
+    "formats": [],
+    "sources": [
+      "web"
+    ],
+    "categories": [],
+    "jsonSchema": {
+      "type": "object",
+      "required": [],
+      "properties": {
+        "company_name": {
+          "type": "string"
+        },
+        "company_description": {
+          "type": "string"
+        }
+      }
+    },
+    "jsonPrompt": "",
+    "agent": {},
+    "url": "atlantacleaninggeeks.com",
+    "endpoint": "search"
+  },
+  "status": "success",
+  "version": "RDvlff4vfksB8bTbi8999",
+  "isPreview": false,
+  "web": [
+    {
+      "url": "https://atlantacleaninggeeks.com/",
+      "title": "Atlanta Cleaning Geeks",
+      "description": "At Atlanta Cleaning Geeks, we offer a range of house cleaning services, including standard maintenance cleaning, deep cleaning, move-in/out cleaning, and home ...",
+      "position": 1
+    },
+    {
+      "url": "https://atlantacleaninggeeks.com/booknow/",
+      "title": "Book Now - Atlanta Cleaning Geeks",
+      "description": "We strive to simplify your life by offering a hassle-free home cleaning service experience with a reliable team you can rely on.",
+      "position": 2
+    },
+    {
+      "url": "https://atlantacleaninggeeks.com/checklist/",
+      "title": "Cleaning Checklist - Atlanta Cleaning Geeks",
+      "description": "At Atlanta Cleaning Geeks, we offer a range of house cleaning services, including standard maintenance cleaning, deep cleaning, move-in/out cleaning, and home ...",
+      "position": 3
+    },
+    {
+      "url": "https://atlantacleaninggeeks.com/contact-us/",
+      "title": "Contact Us - Atlanta Cleaning Geeks",
+      "description": "Call now for free estimate (404) 267-1394. Email: info@atlantacleaninggeeks.com. Get In Touch. To contact us fill out this form, we endeavor to answer all ...",
+      "position": 4
+    },
+    {
+      "url": "https://atlantacleaninggeeks.com/residential-cleaning/",
+      "title": "Residential Cleaning – Atlanta Cleaning Geeks",
+      "description": "At Atlanta Cleaning Geeks, we offer a range of house cleaning services, including standard maintenance cleaning, deep cleaning, move-in/out cleaning, and home ...",
+      "position": 5
+    },
+    {
+      "url": "https://www.facebook.com/AtlantaCleaningGeeksLLC/",
+      "title": "Atlanta Cleaning Geeks (@AtlantaCleaningGeeksLLC) - Facebook",
+      "description": "We remove deep-seated dirt, stains, and odors, leaving your space fresh, clean, and well-maintained.✨ Book your cleaning today! Call (404) 267 1394, or book ...",
+      "position": 6
+    },
+    {
+      "url": "https://atlantacleaninggeeks.com/commercial-cleaning/",
+      "title": "Commercial Cleaning – Atlanta Cleaning Geeks",
+      "description": "We provide commercial cleaning solutions that extend beyond mere aesthetics. Our objective is to cultivate a healthy and productive work environment.",
+      "position": 7
+    },
+    {
+      "url": "https://www.yelp.com/biz/atlanta-cleaning-geeks-atlanta-2",
+      "title": "ATLANTA CLEANING GEEKS - Updated March 2026 - Yelp",
+      "description": "More info about Atlanta Cleaning Geeks · Map · (404) 267-1394. Call Now · More Info. Hours. Ask the Community - Atlanta Cleaning Geeks. Don't See Your Question ...",
+      "position": 8
+    },
+    {
+      "url": "https://www.instagram.com/p/DW_oDD5Euzp/",
+      "title": "Atlanta Cleaning Geeks' Deep Cleaning is a comprehensive service ...",
+      "description": "Our Professional Cleaning Services: ✓ Deep cleaning ✓ Move In/Out Cleaning ✓ Recurring Cleaning ✓ Carpet cleaning & more! Tailored to your ...",
+      "position": 9
+    },
+    {
+      "url": "https://atlantacleaninggeeks.com/about-us/",
+      "title": "About Us - Atlanta Cleaning Geeks",
+      "description": "Our expert team provides a range of services, including deep cleaning, move-in/out cleaning, and regular maintenance cleaning.",
+      "position": 10
+    }
+  ],
+  "news": [],
+  "images": []
+}
